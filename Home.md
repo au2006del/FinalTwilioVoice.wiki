@@ -25,3 +25,10 @@ https://drive.google.com/drive/u/1/folders/1XRiq3GUjJqRGwtwuyTZmVI-O2ivvU9og
 
 Final Presentation: Uploaded on github 
 https://drive.google.com/file/d/17-MUv4Ii6FpAKHYYltbzSj99r6-BZlDD/view?usp=sharing
+
+Video of Story:
+Video 1: 
+https://drive.google.com/file/d/1yxVF1eAqV8pc7nhTGbO2WrsfUoP0ivNy/view?usp=sharing
+
+Video 2:
+https://drive.google.com/file/d/1OEzhyqsM7wX2ux6_Xfa4oque5ZIisik_/view?usp=sharing
