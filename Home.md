@@ -1,6 +1,6 @@
 Idea: In today’s world, there are many countries, which faces the major problem of domestic violence. Domestic Violence is a pattern of abusive behavior in any relationship that is used by one partner to gain control over another intimate partner. There are many types of domestic violence abuse. Some of them  who face this violence are Women, Children and family members. So we decided to create an app that would send help just by a click and call.
 
-Project Description:  We are creating an app with the help of Twilio voice.  In this app, we are having a facility of call us where the concerned person who is facing domestic violence can just call us and report about it. 
+Project Description:  We are creating an voice system with the help of Twilio voice.  In this app, we are having a facility of call us where the concerned person who is facing domestic violence can just call us and report about it. 
 We will record the issue that has been stated to us and then forward it to the concerned authorities. Our app also tracks the location of the victim once he or she call us so that we can send the required help to them.  We send them a confirmation message stating that issue has been reported to us.
 Our app also focus on knowledging the people as either to how to protect themselves while facing the domestic violence at home or at workplace. We also give them the address of the nearest counselling center so that they are properly trained to fight back and not face the same issue repeatedly.
 
