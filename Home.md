@@ -15,13 +15,13 @@ _**Interview Result:**_ We interviewed Some people and valued there feedback. We
 _**Video Pitch:**_ It is been uploaded on github 
 
 **Research Power Point:**
-https://drive.google.com/drive/u/1/folders/1XRiq3GUjJqRGwtwuyTZmVI-O2ivvU9og
+https://drive.google.com/file/d/1PJnl0YZtODj3BIitE280jNaZxYf7XweE/view?usp=sharing
 
 **Persona Template:**  Uploaded on Github :
-https://drive.google.com/drive/u/1/folders/1XRiq3GUjJqRGwtwuyTZmVI-O2ivvU9og
+https://drive.google.com/file/d/1FiUEFSAUF_O235dh70cRcoe39SnHFsn8/view?usp=sharing
 
 **Prototype:**   Uploaded on github 
-https://drive.google.com/drive/u/1/folders/1XRiq3GUjJqRGwtwuyTZmVI-O2ivvU9og
+https://drive.google.com/file/d/1UZQj7QVAmgD6J8Fes7SJ_TrlnKq3FRtl/view?usp=sharing
 
 
 _**Final Presentation:**_ Uploaded on github 
