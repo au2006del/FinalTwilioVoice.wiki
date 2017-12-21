@@ -10,7 +10,7 @@ The message that is recorded is saved in out twilio voice and can be heard by us
 * Get information about how to fight back
 * If our representatives are busy record your message and sent back we will get back.
 
-_**Interview Result: **_ We interviewed Some people and valued there feedback. We got some new options to create in our system. We got our app tested by many friends back in India and Valued there feedback. We considered there suggestions and implemented it during our Twilio Voice creation. 
+_**Interview Result:**_ We interviewed Some people and valued there feedback. We got some new options to create in our system. We got our app tested by many friends back in India and Valued there feedback. We considered there suggestions and implemented it during our Twilio Voice creation. 
 
 _**Video Pitch:**_ It is been uploaded on github 
 
